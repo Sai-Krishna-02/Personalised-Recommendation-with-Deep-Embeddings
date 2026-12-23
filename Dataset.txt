@@ -1,0 +1,27 @@
+IMPORTANT: No External Datasets Required.
+
+This News Recommendation System does not require any external dataset files to run. The system automatically fetches live news data from NewsAPI.
+
+How Data is Handled:
+
+Live News Data:
+
+Source: NewsAPI (https://newsapi.org
+)
+
+Type: Real-time news articles
+
+Categories: Technology, Business, Sports, Health, Science, Entertainment
+
+Frequency: Fetched automatically when you run the application
+
+Local Storage:
+
+User Data: Stored in SQLite database (news_users_advanced.db)
+
+Articles: Cached temporarily for better performance
+
+Embeddings: Generated automatically from article content
+
+Auto-Created Files:
+When you run the application, these files are created automatically.

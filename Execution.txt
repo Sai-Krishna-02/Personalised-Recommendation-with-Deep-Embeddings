@@ -1,0 +1,7 @@
+• There is no separate execution file provided.
+
+• The project can be run directly in Visual Studio Code.
+
+• To run the project, open the project folder in VS Code, install the required dependencies (if any), and run the main program file.
+
+• The output will appear on the screen (console or application window) as per the project functionality.
